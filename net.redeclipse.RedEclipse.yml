@@ -4,7 +4,9 @@ runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 command: redeclipse
 finish-args:
-  - --device=all
+  - --device=dri
+  - --device=input
+  - --device-if=all:!has-input-device
   - --share=ipc
   - --share=network
   - --socket=fallback-x11
